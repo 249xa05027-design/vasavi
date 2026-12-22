@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Media Queries</title>
+    <style>
+        .titlebox {
+            text-align: center;
+            padding: 20px;
+            font-weight: bold;
+            font-style: italic;
+            background: cornflowerblue;
+            color: black;
+            margin-bottom: 10px;
+        }
+        .container {
+            display: grid;
+            gap: 10px;
+        }
+        .box {
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Mobile (less than 600px): 1 column, light blue */
+        @media (max-width: 599px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            .box {
+                background: lightblue;
+            }
+        }
+
+        /* Tablet (600px to 899px): 2 columns, light green */
+        @media (min-width: 600px) and (max-width: 899px) {
+            .container {
+                grid-template-columns: 1fr 1fr;
+            }
+            .box {
+                background: lightgreen;
+            }
+        }
+
+        /* Desktop (900px and wider): 3 columns, light coral */
+        @media (min-width: 900px) {
+            .container {
+                grid-template-columns: 1fr 1fr 1fr;
+                max-width: 900px;
+                margin: 0 auto;
+            }
+            .box {
+                background: lightcoral;
+                padding: 30px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="titlebox"><h1>Media Queries using CSS</h1></div>
+    <div class="container">
+        <div class="box">
+            <h1>HTML</h1>
+            <p>This is box 1</p>
+        </div>
+        <div class="box">
+            <h1>CSS</h1>
+            <p>This is box 2</p>
+        </div>
+        <div class="box">
+            <h1>SCRIPT</h1>
+            <p>This is box 3</p>
+        </div>
+    </div>
+</body>
+</html>

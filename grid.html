@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Grid</title>
+        <style>
+            .titlebox{
+                padding: 20px;
+                text-align: center;
+                font-weight: 100;
+                font-style: italic;
+                background: rebeccapurple;
+                color:black;
+                margin-bottom: 20px;
+            }
+            .container{
+                display: grid;
+                grid-template-columns: repeat(2,1fr);
+                gap: 10px;
+            }
+            .box{
+                background: lavender;
+                padding: 20px;
+                text-align: center;
+            }
+        </style>
+        <body>
+            <div class="titlebox"><h1>Grid using CSS</h1></div>
+        <div class="container">
+            <div class="box">
+                <h1>HTML</h1>
+                <p>This is box 1</p>
+            </div>
+            <div class="box">
+                <h1>CSS</h1>
+                <p>This is box 2</p>
+            </div>
+            <div class="box">
+                <h1>SCRIPT</h1>
+                <p>This is box 3</p>
+            </div>
+            <div class="box">
+                <h1>JAVA</h1>
+                <p>This is box 4</p>
+            </div>
+        </div>
+        </body>
+    </head>
+</html>

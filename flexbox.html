@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FlexBox</title>
+        <style>
+            .titlebox{
+                padding: 20px;
+                text-align: center;
+                font-weight: 100;
+                font-style: italic;
+                background:palevioletred;
+                color:black;
+                margin-bottom: 20px;
+            }
+            .box{
+                background-color:lightpink;
+                padding: 20px;
+                margin: 10px;
+                text-align: center;
+            } .container{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 10px;
+                flex-wrap: 1;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="titlebox"><h1>Flex-Box using CSS</h1></div>
+        <div class="container">
+            <div class="box">
+                <h1>HTML</h1>
+                <p>This is box 1</p>
+            </div>
+            <div class="box">
+                <h1>CSS</h1>
+                <p>This is box 2</p>
+            </div>
+            <div class="box">
+                <h1>SCRIPT</h1>
+                <p>This is box 3</p>
+            </div>
+        </div>
+    </body>
+</html>
